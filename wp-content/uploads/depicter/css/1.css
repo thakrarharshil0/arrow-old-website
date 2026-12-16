@@ -1,0 +1,84 @@
+
+.depicter-revert.depicter-1 .depicter-layers-wrapper{
+	padding-left:15px;
+	padding-right:15px;
+}
+.depicter-revert .depicter-1-element-7{
+	font-size:13px;
+	text-align:center;
+	color:#FFF;
+	font-family:"Montserrat";
+	font-weight:500;
+	text-transform:capitalize;
+	background-color:transparent;
+	border-width:2px;
+	border-style:solid;
+	border-color:#ffffff;
+	border-radius:20px;
+}
+.depicter-revert .depicter-1-element-7:not(.depicter-hover-off){
+	transition:all ease 0.5s;
+}
+.depicter-revert .depicter-1-element-7:not(.depicter-hover-off):hover {
+	color:#000000;
+	background-color:#ffffff;
+	border-color:#707070;
+}
+.depicter-revert .depicter-1-element-5{
+	font-size:100px;
+	color:#FFF;
+	font-family:"Philosopher";
+	font-weight:400;
+	line-height:120%;
+	text-transform:capitalize;
+	background-color:transparent;
+}
+.depicter-revert .depicter-1-element-3{
+	font-size:100px;
+	color:#FFF;
+	font-family:"Philosopher";
+	font-weight:400;
+	line-height:120%;
+	text-transform:capitalize;
+	background-color:transparent;
+}
+.depicter-revert .depicter-1-element-4{
+	background-color:#ffffff;
+}
+.depicter-revert .depicter-1-section-1 .depicter-bg-video{
+	background-color:#FFF;
+	filter:none;
+}
+.depicter-revert .depicter-1-section-1 .depicter-bg-video::after{
+	content:"";
+	display:block;
+	position:absolute;
+	top:0;
+	bottom:0;
+	right:0;
+	left:0;
+	z-index:1;
+	background-color:rgba(188, 156, 84, 0.5);
+}
+
+/***** Mobile *****/
+@media screen and (max-width: 767px){
+
+.depicter-revert .depicter-1-element-5{
+	font-size:40px;
+	color:#FFF;
+	font-family:"Philosopher";
+	font-weight:400;
+	line-height:120%;
+	text-transform:capitalize;
+}
+.depicter-revert .depicter-1-element-3{
+	font-size:20px;
+	color:#FFF;
+	font-family:"Philosopher";
+	font-weight:400;
+	line-height:120%;
+	text-transform:lowercase;
+}
+
+}
